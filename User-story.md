@@ -1,4 +1,4 @@
-Jag skrev en user story baserat på en budgetapp jag använt tidigare.
+För att komma på idéer till klasser och metoder skrev jag en user story baserat på en budgetapp jag använt tidigare.
 
 Användaren skapar ett konto. Det finns färdigskapade kategorier med underkategorier:
 Kommunikation/Post, Kommunikarion/Telefon, Hobby/Hantverk, Hobby/Semester, Hobby/Events, Hobby/Abonnemang, Hälsa/Skönhet, Hälsa/Sjukvård, Hushåll/Förbrukningsvaror, Hushåll/Inredning, Mat/Livsmedel, Mat/Restaurang, Mat/Snacks, Shopping/Pappersvaror, Shopping/Kläder & accessoarer, Transport/Långdistans, Transport/Lokaltrafik, Utgifter/Utbildning
