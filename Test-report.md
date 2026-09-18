@@ -9,8 +9,8 @@
 |addExpense - category Hobby/Vacation|||
 |addExpense - category Hobby/Events|||
 |addExpense - category Hobby/Subscriptions|||
-|addExpense - category Health/Beauty|||
-|addExpense - category Health/Healthcare|||
+|addExpense - category Health & Beauty/Beauty|||
+|addExpense - category Health & Beauty/Healthcare|||
 |addExpense - category Household/Decor|||
 |addExpense - category Household/Consumables|||
 |addExpense - category Shopping/Stationaries|||
