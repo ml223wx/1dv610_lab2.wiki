@@ -56,5 +56,7 @@
 |---|---|---|
 |getExpensesByMonth|||
 |isValid|||
+|addcategory|||
+|addSubcategory|||
 
 ||||
