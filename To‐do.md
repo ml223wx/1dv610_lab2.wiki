@@ -11,3 +11,8 @@
 -- Testresultat
 - Skapa en tabell med exempel på 5 identifierare (t.ex. klasser/metoder/variabler) enligt Kapitel 2 - Namngivning
 - Skapa en tabell med de 5 längsta funktionerna enligt Kapitel 3 - Funktioner
+
+
+IDEER:
+- Implementera funktion för valutaomvandling
+- Implementera removeExpense()
