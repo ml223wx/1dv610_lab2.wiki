@@ -20,3 +20,4 @@ MÅSTE FIXA:
 IDEER:
 - Implementera funktion för valutaomvandling
 - Implementera removeExpense()
+- Fixa att månaderna ej är intuitiva
