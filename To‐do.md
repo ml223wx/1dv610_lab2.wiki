@@ -14,6 +14,7 @@
 
 MÅSTE FIXA:
 - "Dublett"(?) i categoryManager och expenseManager, alreadyExists() vs categoryExists()
+- Error handling
 
 
 IDEER:
