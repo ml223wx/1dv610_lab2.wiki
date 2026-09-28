@@ -21,3 +21,4 @@ IDEER:
 - Implementera funktion för valutaomvandling
 - Implementera removeExpense()
 - Fixa att månaderna ej är intuitiva
+- Sortera på datum när man laddar historik (alltså att man kan ladda in expenses i efterhand och att de sorteras)
